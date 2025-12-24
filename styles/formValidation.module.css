@@ -1,0 +1,75 @@
+.container {
+  min-height: 90vh;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.container:first-child {
+  font-family: "Kalameh";
+  font-size: 1rem;
+  
+}
+.formContainer {
+  background-color: #ffffff;
+  border-radius: 40px;
+  width: 340px;
+  height: fit-content;
+  padding: 40px 25px  5px 25px;
+  margin-top: 5vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: clamp(1rem, 1vw, 2rem);
+  text-align: center;
+  max-width: 90vw;
+  min-width: 300px;
+  
+}
+
+.title {
+  font-size: 1.3rem;
+  font-weight: 400;
+}
+.inputBox {
+  font-family: "Vazirmatn", sans-serif;
+  font-size: 0.8rem;
+  width: 100%;
+  border-radius: 15px;
+  padding: 10px 10px;
+  border: none;
+  background-color: #f2f2f2;
+  box-sizing: border-box;
+}
+.inputs {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+}
+.submitButton {
+  background-color: var(--btn-color);
+  border: none;
+  color: #ffffff;
+  border-radius: 15px;
+  font-family: "Vazirmatn", sans-serif;
+  font-size: 1rem;
+  width: 100%;
+  padding: 8px 0;
+}
+.txtMessage{
+  font-size: 0.8rem;
+  text-align: right;
+  font-family:"Vazirmatn", sans-serif;
+}
+.txtP {
+  font-size: 0.8rem;
+  text-align: right;
+  margin: 0 0px 15px 0px;
+  font-family:"Vazirmatn", sans-serif;
+}
+.formLink{
+  text-decoration: none;
+  color: var(--btn-color);
+}

@@ -1,0 +1,73 @@
+.imageIcon {
+  height: 18px;
+}
+.searchBox {
+  display: flex;
+  align-items: center;
+  width: 80%;
+}
+.searchInput {
+  background-color: #ffffff;
+  font-family: "Vazirmatn", sans-serif;
+  font-size: 0.8rem;
+  border: none;
+  box-sizing: border-box;
+  padding: 10px 10px;
+}
+.searchInput:focus {
+  border: none;
+  box-shadow: none;
+  outline: none;
+}
+.headerContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 15px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  color: #282828;
+}
+
+.headerContainer > :last-child {
+  border-right: 1.5px solid #e4e4e4;
+  padding-right: 15px;
+}
+.dashboardContainer {
+  width: 90%;
+  max-width: 1200px;
+  margin: 10px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.title {
+
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.addProducts {
+  background-color: var(--btn-color);
+  color: #ffffff;
+  width: fit-content;
+  padding: 10px 10px;
+  height: fit-content;
+  font-size: 0.8rem;
+  border-radius: 10px;
+  cursor: pointer;
+}
+@media (max-width: 760px) {
+  .dashboardContainer {
+    width: 100%;
+  }
+  .addProducts {
+    font-size: 0.8rem;
+  }
+}

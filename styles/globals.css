@@ -1,16 +1,23 @@
-:root{
-    --btn-color:#55A3F0;
-    font-family:"Vazirmatn", sans-serif ;
-    margin: 0;
-    padding: 0;
+:root {
+  --btn-color: #55a3f0;
+  font-family: "Vazirmatn", sans-serif;
+  margin: 0;
+  padding: 0;
 }
 @font-face {
-  font-family: 'Kalameh';
-  src: url('../assets/fonts/Kalameh.woff2') format('woff2'),
-       url('../assets/fonts/Kalameh.woff') format('woff');
-  font-display: swap; 
+  font-family: "Kalameh";
+  src: url("../assets/fonts/Kalameh.woff2") format("woff2"),
+    url("../assets/fonts/Kalameh.woff") format("woff");
+  font-display: swap;
 }
-body{
-    background-color: #F7F8F8;
-    direction: rtl;
+body {
+  background-color: #f7f8f8;
+  direction: rtl;
+  font-family: "Vazirmatn", sans-serif;
+}
+button{
+  border: none;
+  border-radius: 15px;
+  font-family: "Vazirmatn", sans-serif;
+  
 }

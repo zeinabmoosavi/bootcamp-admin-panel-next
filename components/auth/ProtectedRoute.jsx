@@ -7,10 +7,9 @@ function ProtectedRoute({ children }) {
   const router = useRouter();
 
   useEffect(() => {
-    
     if (!isAuthenticated) {
-      router.push("/auth/login");
-    }
+      router.replace("/auth/login");
+    }else router.replace("/dashboard");
   }, [isAuthenticated, router]);
 
   return children;

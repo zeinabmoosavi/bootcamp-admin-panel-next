@@ -1,9 +1,10 @@
+import DashboardPage from "../../components/adminPanel/DashboardPage";
 import ProtectedRoute from "../../components/auth/ProtectedRoute";
 
 function index() {
   return (
     <ProtectedRoute>
-      <div>index</div>
+      <DashboardPage />
     </ProtectedRoute>
   );
 }

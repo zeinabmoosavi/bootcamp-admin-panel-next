@@ -1,8 +1,7 @@
+import ProtectedRoute from "../components/auth/ProtectedRoute";
 
 export default function Home() {
   return (
-    <div >
-     داشبورد
-    </div>
+    <ProtectedRoute />
   )
 }

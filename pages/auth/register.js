@@ -1,6 +1,9 @@
-import RegistrationPage from "../../components/auth/RegistrationPage"
+import ProtectedRoute from "../../components/auth/ProtectedRoute";
+import RegistrationPage from "../../components/auth/RegistrationPage";
 export default function register() {
   return (
-    <div><RegistrationPage /></div>
-  )
+    <ProtectedRoute>
+      <RegistrationPage />
+    </ProtectedRoute>
+  );
 }

@@ -1,8 +1,11 @@
-import LoginPage from "../../components/auth/LoginPage"
+import LoginPage from "../../components/auth/LoginPage";
+import ProtectedRoute from "../../components/auth/ProtectedRoute";
 function login() {
   return (
-    <div><LoginPage /></div>
-  )
+    <ProtectedRoute>
+      <LoginPage />
+    </ProtectedRoute>
+  );
 }
 
-export default login
+export default login;
